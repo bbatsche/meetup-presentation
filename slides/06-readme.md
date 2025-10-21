@@ -17,6 +17,7 @@
 - "Marketing" page for your library <!-- .element: class="fragment" -->
 - Pitch why somebody would want to use your project <!-- .element: class="fragment" -->
 - Give simple use cases that show its value <!-- .element: class="fragment" -->
+- It's ok to use more enthusiastic language <!-- .element: class="fragment" -->
 - Badges are cool... <!-- .element: class="fragment" -->
   - ...but don't over do it <!-- .element: class="fragment" -->
 

@@ -1,7 +1,7 @@
 <!-- .slide: data-transition="slide" data-auto-animate -->
 # Results
 
-![GitHub repository sidebar highlighting links to project resources](../img/project-sidebar.png)
+![GitHub repository tabs highlighting links to project resources](../img/project-tabs.png)
 <!-- .element: class="r-stretch" -->
 
 Adding these files change the way GitHub presents your project
@@ -44,6 +44,7 @@ Adding these files change the way GitHub presents your project
 - <!-- .element: class="fragment" --> <a href="https://github.com/bbatsche/php-project-template/">PHP Project Template</a>
   - <!-- .element: class="fragment" --> PHP library specific
   - <!-- .element: class="fragment" --> ...also Ben Batschelet specific
+- <!-- .element: class="fragment" --> Ben Ramsey's <a href="https://github.com/ramsey/php-library-starter-kit">PHP Library Starter Kit</a>
 
 ***
 
@@ -51,6 +52,7 @@ Adding these files change the way GitHub presents your project
 ## Where can I find out more about you?
 
 - GitHub: [@bbatsche](https://github.com/bbatsche)
-- Bluesky: [@bbatsche.bsky.social](https://bsky.app/profile/bbatsche.bsky.social)
+- Bluesky: [@bbatsche.dev](https://bsky.app/profile/bbatsche.dev)
 - Mastodon: [@bbatsche@phpc.social](https://phpc.social/@bbatsche)
 - LinkedIn: [@bbatsche](https://www.linkedin.com/in/bbatsche/)
+- Discord: [@bbatsche](https://discord.com/users/bbatsche)

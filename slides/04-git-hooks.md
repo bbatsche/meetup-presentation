@@ -16,3 +16,4 @@
 - <!-- .element: class="fragment" --> Use judiciously (double edged sword)
   - <!-- .element: class="fragment" --> Limit to quick, simple checks
   - <!-- .element: class="fragment" --> Try to target only modified files
+  - <!-- .element: class="fragment" --> Don't create more friction than you solve

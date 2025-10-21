@@ -9,8 +9,8 @@ Creating open source projects<br>developers *enjoy* contributing to
 # Who am I?
 
 - Ben Batschelet <!-- .element: class="fragment" -->
-- Web developer for 15 years <!-- .element: class="fragment" -->
-- Senior software engineer with Adobe <!-- .element: class="fragment" -->
+- Web developer for 15+ years <!-- .element: class="fragment" -->
+- Looking for a work! <!-- .element: class="fragment" -->
 
 ***
 
@@ -18,7 +18,7 @@ Creating open source projects<br>developers *enjoy* contributing to
 # Who am I?
 
 - Ben Batschelet
-- Web developer for 15 years
+- Web developer for 15+ years
 - Maintainer of several open source PHP libraries
 
 ---
