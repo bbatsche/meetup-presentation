@@ -1,37 +1,54 @@
 <!-- .slide: data-transition="fade" -->
 # Results
 
-![GitHub repository tabs highlighting links to project resources](../img/project-tabs.png)
-<!-- .element: class="r-stretch" -->
-
 Adding these files change the way GitHub presents your project
+
+![GitHub repository tabs highlighting links to project resources](../img/project-tabs.png)
 
 ***
 
 <!-- .slide: data-transition="fade" -->
 # Results
+
+Adding these files change the way GitHub presents your project
+
+![project right hand side bar](../img/project-sidebar.png)
+
+***
+
+<!-- .slide: data-transition="fade" -->
+# Results
+
+Adding these files change the way GitHub presents your project
+
+![summary of MIT license](../img/license-summary.png)
+
+***
+
+<!-- .slide: data-transition="fade" -->
+# Results
+
+Adding these files change the way GitHub presents your project
 
 ![new issue templates](../img/issue-templates.png)
 
-Adding these files change the way GitHub presents your project
-
 ***
 
 <!-- .slide: data-transition="fade" -->
 # Results
+
+Adding these files change the way GitHub presents your project
 
 ![new issue sidebar](../img/new-issue-sidebar.png)
 
-Adding these files change the way GitHub presents your project
-
 ***
 
 <!-- .slide: data-transition="fade" -->
 # Results
 
-![comment footer](../img/comment-panel.png)
-
 Adding these files change the way GitHub presents your project
+
+![comment footer](../img/comment-panel.png)
 
 ***
 
