@@ -21,7 +21,7 @@ const slides = new Reveal({
   },
   center: false,
   width: 1280,
-  height: 800,
+  height: 720,
   margin: 0.2,
 });
 

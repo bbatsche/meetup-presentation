@@ -81,8 +81,8 @@ body:
 
 - <!-- .element: class="fragment" --> <code>.github/PULL_REQUEST_TEMPLATE.md</code>
 - Guide developer through PR process <!-- .element: class="fragment" -->
-- Use checklists to cover non-automated steps <!-- .element: class="fragment" -->
 - Help contributors know what's expected of their PRs <!-- .element: class="fragment" -->
+- Use checklists to cover non-automated steps <!-- .element: class="fragment" -->
 
 ***
 

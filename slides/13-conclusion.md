@@ -42,7 +42,7 @@ Adding these files change the way GitHub presents your project
 ## Where can I get all this?
 
 - <!-- .element: class="fragment" --> <a href="https://github.com/bbatsche/php-project-template/">PHP Project Template</a>
-  - <!-- .element: class="fragment" --> PHP library specific
+  - <!-- .element: class="fragment" --> Slightly out of date 🙃
   - <!-- .element: class="fragment" --> ...also Ben Batschelet specific
 - <!-- .element: class="fragment" --> Ben Ramsey's <a href="https://github.com/ramsey/php-library-starter-kit">PHP Library Starter Kit</a>
 
@@ -56,3 +56,12 @@ Adding these files change the way GitHub presents your project
 - Mastodon: [@bbatsche@phpc.social](https://phpc.social/@bbatsche)
 - LinkedIn: [@bbatsche](https://www.linkedin.com/in/bbatsche/)
 - Discord: [@bbatsche](https://discord.com/users/bbatsche)
+
+***
+
+<!-- .slide: data-transition="slide" -->
+# Got Feedback?
+
+![QR code for presentation joind.in](../img/joindin.png) <!-- .element: class="r-stretch" -->
+
+https://joind.in/talk/fba32

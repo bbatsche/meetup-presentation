@@ -50,13 +50,11 @@ An ignore file for your development files <!-- .element: class="fragment" -->
 <!-- .slide: data-transition="slide-in fade-out" -->
 # Gitattributes
 
-![ConsoleColor repo downloaded without gitattributes](../img/gitattributes-before.png)
-<!-- .element: class="r-stretch" -->
+![ConsoleColor repo downloaded without gitattributes](../img/gitattributes-before.png) <!-- .element: data-preview-image -->
 
 ***
 
 <!-- .slide: data-transition="fade-in slide-out" -->
 # Gitattributes
 
-![ConsoleColor repo downloaded with gitattributes](../img/gitattributes-after.png)
-<!-- .element: class="r-stretch" -->
+![ConsoleColor repo downloaded with gitattributes](../img/gitattributes-after.png) <!-- .element: data-preview-image -->
