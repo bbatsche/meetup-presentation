@@ -1,5 +1,5 @@
 <!-- .slide: data-transition="slide" data-auto-animate -->
-# Issue Templates
+# Issue Forms
 
 - <!-- .element: class="fragment" --> <code>.github/ISSUE_TEMPLATE/&lt;name&gt;.yml</code>
 - <!-- .element: class="fragment" --> Help guide users to create useful issues for your project
@@ -14,7 +14,7 @@ new beta feature allows you to create issue forms via yaml
 ***
 
 <!-- .slide: data-transition="slide" data-auto-animate -->
-# Issue Templates
+# Issue Forms
 
 - Focus on key items for a particular issue <!-- .element: class="fragment" -->
 - Give users freedom to explain their thoughts <!-- .element: class="fragment" -->
@@ -27,7 +27,7 @@ note: if you're creating a bug report form, what are the key items you need for 
 ***
 
 <!-- .slide: data-transition="slide" data-auto-animate -->
-# Issue Templates
+# Issue Forms
 
 ```yaml [1-4|6-8|10-23|25-34]
 name: Feature Request
@@ -69,17 +69,17 @@ body:
 ***
 
 <!-- .slide: data-transition="slide" data-auto-animate -->
-# Issue Templates
+# Issue Form
 
-![feature request issue form on GitHub](../img/feature-request-form.png)
-<!-- .element: class="r-stretch" -->
+![feature request issue form on GitHub](../img/feature-request-form.png) <!-- .element: data-preview-image -->
 
-***
+---
 
 <!-- .slide: data-transition="slide" data-auto-animate -->
 # Pull Request Templates
 
 - <!-- .element: class="fragment" --> <code>.github/PULL_REQUEST_TEMPLATE.md</code>
+- Markdown that prepopulates the pull request description field <!-- .element: class="fragment" -->
 - Guide developer through PR process <!-- .element: class="fragment" -->
 - Help contributors know what's expected of their PRs <!-- .element: class="fragment" -->
 - Use checklists to cover non-automated steps <!-- .element: class="fragment" -->
@@ -123,3 +123,11 @@ body:
 - [ ] Fixes for existing functionality (patch release)
 - [ ] Fixes to an earlier major or minor release version
 ```
+
+note: first comment gives developer instructions on what to put in the PR title
+second comment tells developer what they need to do to make the PR useful and mergeable
+contribution checklist: developer must do these steps before the PR can be merged
+also useful for *me* as an individual developer
+second checklist: helps maintainers know what branch it should be targetting and
+and what release it will go into; could also be done with labels but checklist
+puts them front and center

@@ -4,8 +4,13 @@
 - <!-- .element: class="fragment" --> <code>.editorconfig</code> at the root of your project
 - <!-- .element: class="fragment" --> Modify editor settings of your contributors
 - <!-- .element: class="fragment" --> Simple <a href="https://editorconfig.org/">specification</a> (editorconfig.org)
+- <!-- .element: class="fragment" --> Mostly focused on whitespace
 - <!-- .element: class="fragment" --> Especially useful for files that aren't checked by your style utility (configs, <code>*.xml</code>, <code>*.yml</code>, etc)
-- <!-- .element: class="fragment" --> Not necessarily a silver bullet
+- <!-- .element: class="fragment" --> Not a replacement for style checker
+  - <!-- .element: class="fragment" --> ...but helps optimize for it
+
+note: since editorconfig tweaks settings for the editor will make sure people are following
+styles as they *create* code, as opposed to after the fact
 
 ***
 

@@ -49,4 +49,4 @@ that'll help others when contributing or using it
 
 note: if you go to any conference on PHP there will be at least three sessions
 about testing and static analysis, and that's been true for the last 15 years (ask me how I know)
-we'll be going through the project on a file by file baseis
+we'll be going through the project on a file by file basis

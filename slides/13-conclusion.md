@@ -1,4 +1,4 @@
-<!-- .slide: data-transition="slide" data-auto-animate -->
+<!-- .slide: data-transition="fade" -->
 # Results
 
 ![GitHub repository tabs highlighting links to project resources](../img/project-tabs.png)
@@ -8,31 +8,28 @@ Adding these files change the way GitHub presents your project
 
 ***
 
-<!-- .slide: data-transition="slide" data-auto-animate -->
+<!-- .slide: data-transition="fade" -->
 # Results
 
 ![new issue templates](../img/issue-templates.png)
-<!-- .element: class="r-stretch" -->
 
 Adding these files change the way GitHub presents your project
 
 ***
 
-<!-- .slide: data-transition="slide" data-auto-animate -->
+<!-- .slide: data-transition="fade" -->
 # Results
 
 ![new issue sidebar](../img/new-issue-sidebar.png)
-<!-- .element: class="r-stretch" -->
 
 Adding these files change the way GitHub presents your project
 
 ***
 
-<!-- .slide: data-transition="slide" data-auto-animate -->
+<!-- .slide: data-transition="fade" -->
 # Results
 
 ![comment footer](../img/comment-panel.png)
-<!-- .element: class="r-stretch" -->
 
 Adding these files change the way GitHub presents your project
 

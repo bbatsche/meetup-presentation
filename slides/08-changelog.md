@@ -12,6 +12,8 @@
 - <!-- .element: class="fragment" --> Mention whether you follow <a href="https://semver.org/">Semantic Versioning</a>.
   - <!-- .element: class="fragment" --> ...which you definitely are, right?
 
+note: taken verbatim from keepachangelog.com
+
 ***
 
 <!-- .slide: data-transition="slide" data-auto-animate -->
@@ -23,6 +25,8 @@
 - `Removed` for now removed features.
 - `Fixed` for any bug fixes.
 - `Security` in case of vulnerabilities.
+
+note: this *can* be a use case for commit message hooks but still breaks the guide of "changelogs are for humans"
 
 ***
 
@@ -47,3 +51,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [PR98]: https://github.com/bbatsche/Verify/pull/98 "Deprecate Attribute"
 ```
+
+note: Top section is boilerplate from keep a changelog
+`Unreleased` section is optional but helpful for documenting changes as you create them
+each entry links to the PR it was implemented in; using reference style links works well for this
+\[ link text \] \[ name of anchor \]
+bottom of the file: \[ name of anchor \]: link url "Link title"
